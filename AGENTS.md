@@ -13,16 +13,16 @@ typed errors in `src/errors.ts`. The SIGINT handler in `src/cli.ts` is the one o
 Behavior changes update `CHANGELOG.md` alongside the code and tests.
 
 GitLab is the source of truth. GitHub carries a read-only push mirror with Actions off: add no
-`.github/workflows/`, and never push there. Setup: seor `design/github-mirror.md`.
+`.github/workflows/`, and never push there. Setup: rseo `design/github-mirror.md`.
 
 Verify with `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, `pnpm citation:check`,
 `pnpm test` — the chain `.githooks/pre-push` and `.gitlab-ci.yml` both run.
 
 A release bumps `version` in `package.json`, `CITATION.cff` and `.zenodo.json` together, and
-`date-released` with them. The Zenodo DOI comes from the GitHub Release: seor
+`date-released` with them. The Zenodo DOI comes from the GitHub Release: rseo
 `design/github-mirror.md` §5. Zenodo reads the tagged tree, so make a GitHub Release only for a
 tag whose tree carries both files: never for `v4.0.0`, which predates them.
-`scripts/check-citation-nonr.py` is vendored from seor; change it there, never here.
+`scripts/check-citation-nonr.py` is vendored from rseo; change it there, never here.
 
 For command usage and flags, see README.md.
 For module layout and runtime invariants, see docs/ARCHITECTURE.md.
