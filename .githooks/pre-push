@@ -32,7 +32,7 @@ if ! command -v pnpm >/dev/null 2>&1; then
   exit 1
 fi
 
-# citation:check runs a stdlib Python script vendored from seor.
+# citation:check runs a stdlib Python script vendored from rseo.
 if ! command -v python3 >/dev/null 2>&1; then
   echo "pre-push: python3 not found on PATH -- citation:check needs it." >&2
   echo "  Install it with:  brew install python" >&2
